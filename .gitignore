@@ -1,0 +1,89 @@
+
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+__MACOSX/
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+.python-version
+.venv/
+.venv*/
+venv/
+env/
+__pypackages__/
+pip-wheel-metadata/
+
+# Packaging / Builds
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Testing / Lint / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Env & Secrets (keep example only)
+.env
+.env.*
+.envrc
+!.env.example
+
+# Knowledge base — keep tiny samples & manifest only
+knowledge-base/*
+!knowledge-base/README.md
+!knowledge-base/samples/**
+!knowledge-base/sources_manifest.jsonl
+
+# Project data / indexes / models (keep folder via .gitkeep)
+indexes/*
+!indexes/.gitkeep
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# Caches / Artifacts
+.cache/
+cache/
+.gradio/
+gradio_cached_examples/
+.huggingface/
+.pyannote/
+lightning_logs/
+wandb/
+mlruns/
+runs/
+
+# Vector / Model Artifacts
+*.faiss
+*.index
+*.npy
+*.npz
+*.pkl
+*.pt
+*.bin
+*.onnx
+*.safetensors
+
+# Allow tiny versioned eval files
+!eval_pairs.jsonl
+!notebooks/*.jsonl
